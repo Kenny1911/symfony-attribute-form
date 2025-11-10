@@ -2,6 +2,19 @@
     "name": "kenny1911/symfony-attribute-form",
     "type": "library",
     "license": "MIT",
+    "description": "Create Symfony forms using PHP attributes to define forms, fields, transformers and event listeners directly in your DTO classes",
+    "keywords": [
+        "symfony",
+        "form",
+        "builder",
+        "factory",
+        "form-builder",
+        "form-factory",
+        "symfony-form",
+        "attributes",
+        "dto",
+        "annotations"
+    ],
     "authors": [
         {
             "name": "Kenny1911",
